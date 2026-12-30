@@ -1,5 +1,5 @@
 # PyMemoryEditor fork:
-Basic fork to enable read, weite and edit memory while in a flatpak application.
+Basic fork to enable read, write and edit memory while in a flatpak application.
 
 
 ## PyMemoryEditor
